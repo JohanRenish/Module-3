@@ -33,3 +33,5 @@ print(remove(s))
 <img width="1917" height="1025" alt="M3-3" src="https://github.com/user-attachments/assets/36db74ec-8255-4a3a-9023-1a26e80c393f" />
 
 ## Result
+successfully solved
+
