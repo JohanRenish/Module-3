@@ -20,3 +20,5 @@ print(8 in x)
 <img width="1917" height="1021" alt="M3-5" src="https://github.com/user-attachments/assets/169d3e28-c782-4a82-940c-09d07aa809fd" />
 
 ## Result
+successfully solved
+
