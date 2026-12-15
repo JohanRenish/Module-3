@@ -20,3 +20,5 @@ print(total)
 <img width="1917" height="1020" alt="M3-1" src="https://github.com/user-attachments/assets/5840c1b9-bf79-42db-95ca-51b439b0a565" />
 
 ## Result
+successfully solved
+
