@@ -31,3 +31,5 @@ print(l1)
 <img width="1917" height="1020" alt="M3-2" src="https://github.com/user-attachments/assets/fd6321ad-d706-43ee-980f-cfb72d5074d3" />
 
 ## Result
+successfully solved
+
